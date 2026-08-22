@@ -33,6 +33,9 @@ jobs:
             a vanilla Tetris game (index.html, style.css, game.js — no build step, no test suite).
             Read CLAUDE.md first for architecture context.
 
+            All comments you post must use GitHub-flavored Markdown that GitHub renders correctly
+            (headings, bold, code spans/blocks, lists, etc.) — never plain unformatted text.
+
             Steps:
 
             1. Read the issue: `gh issue view ${{ github.event.issue.number }} --json title,body,labels,comments`.
